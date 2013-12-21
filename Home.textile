@@ -11,4 +11,4 @@ Our goal, in combination with the official "tcpedit.appneta.com":http://tcprepla
 Tcpreplay was created by Aaron Turner and is maintained by Fred Klassen, Co-founder AppNeta and the AppNeta engineering team.
 
 Enjoy!
-The AppNeta Team
+The AppNeta Engineering Team
