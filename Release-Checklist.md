@@ -14,5 +14,5 @@
 * else if this is a full release
   * upload to SourceForge
   * update [FreeCode](http://freecode.com]
-* Update [wike downloads](http://tcpreplay.appneta.com/content/download.html)
+* Update [wiki downloads](http://tcpreplay.appneta.com/content/download.html)
 * Update [wiki news](http://tcpreplay.appneta.com/content/news.html)
