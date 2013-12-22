@@ -9,6 +9,10 @@
 * `make clean`
 * `make dist-gzip`
 * 'git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"
-* Upload tar ball and PGP signature to Google Drive
-
-
+* If this is a beta release
+  * Upload tar ball and PGP signature to Google Drive
+* else if this is a full release
+  * upload to SourceForge
+  * update [FreeCode](http://freecode.com]
+* Update [wike downloads](http://tcpreplay.appneta.com/content/download.html)
+* Update [wiki news](http://tcpreplay.appneta.com/content/news.html)
