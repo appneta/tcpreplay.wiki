@@ -12,7 +12,7 @@
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `gpg -ab -s tcpreplay-4.x.x.tar.gz`
 * If this is a beta release
-  * Upload tar ball and PGP signature to Google Drive
+  * Upload tarball, CHANGLOG and PGP signature to Google Drive and make public
 * else if this is a full release
   * upload to SourceForge
   * update [FreeCode](http://freecode.com]
