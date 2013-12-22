@@ -9,7 +9,7 @@
 * `make version`
 * `make clean`
 * `make dist-gzip`
-* 'git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"
+* `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * If this is a beta release
   * Upload tar ball and PGP signature to Google Drive
 * else if this is a full release
