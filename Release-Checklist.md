@@ -1,6 +1,7 @@
 * Test performance on minimum Linux and OS X
 * Compile and crosscompile on ARM
-* Update CHANGELOG
+* Update `CHANGELOG`
+* Update version number in `configure.ac`
 * Merge all to master and checkout master
 * Clone to a clean directory `git clone git@github.com:appneta/tcpreplay.git`
 * `./autogen.sh`
