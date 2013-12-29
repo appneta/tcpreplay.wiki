@@ -1,4 +1,4 @@
-Welcome to the Tcpreplay Developer wiki! For user wiki visit http://tcpreplay.appneta.com.
+Welcome to the Tcpreplay Developer wiki! For user wiki visit "http://tcpreplay.appneta.com":http://tcpreplay.appneta.com.
 
     * "Bug Reporting":http://github.com/appneta/tcpreplay/issues
     * [[Developer Community]]
