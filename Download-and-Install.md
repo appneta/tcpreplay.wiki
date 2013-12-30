@@ -6,8 +6,6 @@ git clone git@github.com:appneta/tcpreplay.git
 ```
 
 <br />
-
----
 How To Contribute
 =================
 It's easy. Basically you...
