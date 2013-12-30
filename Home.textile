@@ -2,7 +2,7 @@ Welcome to the Tcpreplay Developer wiki! For user wiki visit "http://tcpreplay.a
 
     * "Bug Reporting":http://github.com/appneta/tcpreplay/issues
     * [[Developer Community]]
-    * "Downloads":http://tcpreplay.appneta.com/content/downloads.html
+    * [[Download and Install]]
     * "Tcpreplay User wiki":http://tcpreplay.appneta.com
     * "Legacy wiki":http://tcpreplay.synfin.net/
     * [[Release Checklist]]
