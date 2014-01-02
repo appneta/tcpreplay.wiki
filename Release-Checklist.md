@@ -6,10 +6,10 @@
 * Clone to a clean directory `git clone git@github.com:appneta/tcpreplay.git`
 * `./autogen.sh`
 * `./configure --with-netmap=/home/fklassen/git/netmap/ --enable-local-libopts`
+* `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
 * `make dist-gzip`
-* `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `gpg -ab -s tcpreplay-4.x.x.tar.gz`
 * `git push origin master`
 * If this is a beta release
