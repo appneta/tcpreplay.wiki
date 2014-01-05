@@ -2,6 +2,7 @@
 * Compile and crosscompile on ARM
 * Update `CHANGELOG`
 * Update version number in `configure.ac`
+* Commit changes
 * Merge all to master and checkout master
 * Test with `sudo make test`
 * Pull latest code for netmap
