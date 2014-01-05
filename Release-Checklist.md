@@ -14,7 +14,7 @@
 * `make clean`
 * `make`
 * `make dist-gzip`
-* `gpg -ab -s tcpreplay-4.x.x.tar.gz`
+* `gpg -ab -u tcpreplay@appneta.com tcpreplay-4.x.x.tar.gz `
 * `git push origin master`
 * If this is a beta release
   * Upload tarball, CHANGLOG and PGP signature to Google Drive and make public
