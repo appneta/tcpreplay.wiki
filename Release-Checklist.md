@@ -3,6 +3,7 @@
 * Update `CHANGELOG`
 * Update version number in `configure.ac`
 * Merge all to master and checkout master
+* Test with `sudo make test`
 * Pull latest code for netmap
 * Clone to a clean directory `git clone git@github.com:appneta/tcpreplay.git`
 * `./autogen.sh`
