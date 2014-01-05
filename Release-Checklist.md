@@ -12,6 +12,7 @@
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
+* `make`
 * `make dist-gzip`
 * `gpg -ab -s tcpreplay-4.x.x.tar.gz`
 * `git push origin master`
