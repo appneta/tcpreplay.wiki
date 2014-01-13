@@ -1,3 +1,12 @@
+User Downloads
+==============
+
+This wiki is for Tcpreplay contributors. Users and distribution maintainers should
+visit the Tcpreplay 4.X Downloads page <http://tcpreplay.appneta.com/wiki/installation.html#downloads>
+
+Contributor Downloads
+=====================
+
 The source code repository has moved to GitHub. You can get a working copy of the repository by 
 installing **git** and executing:
 
