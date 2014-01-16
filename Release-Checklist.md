@@ -25,3 +25,4 @@
   * copy/paste docs/web/*.html contents to man pages in appneta/appneta.github.io project man pages
 * Update [wiki downloads](http://tcpreplay.appneta.com/content/download.html)
 * Update [wiki news](http://tcpreplay.appneta.com/content/news.html)
+* Update [GitHub release notes](https://github.com/appneta/tcpreplay/releases)
