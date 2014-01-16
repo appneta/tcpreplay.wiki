@@ -1,7 +1,7 @@
 * Test performance on minimum Linux and OS X
 * Compile and crosscompile on ARM
 * Update `CHANGELOG`
-* Merge all to master and checkout master
+* Submit pull request, accept and checkout master
 * Update version number in `configure.ac`
 * Commit changes
 * Test with `sudo make test`
