@@ -26,3 +26,5 @@
 * Update [wiki downloads](http://tcpreplay.appneta.com/wiki/installation.html)
 * Update [wiki news](http://tcpreplay.appneta.com/wiki/news.html)
 * Update [GitHub release notes](https://github.com/appneta/tcpreplay/releases)
+* Announce to mail list
+* Tweet
