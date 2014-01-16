@@ -6,7 +6,6 @@
 * Commit changes
 * Test with `sudo make test`
 * Pull latest code for netmap
-* Clone to a clean directory `git clone git@github.com:appneta/tcpreplay.git`
 * `./autogen.sh`
 * `./configure --with-netmap=/home/fklassen/git/netmap-release/ --enable-local-libopts`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
