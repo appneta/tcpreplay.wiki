@@ -1,9 +1,9 @@
 * Test performance on minimum Linux and OS X
 * Compile and crosscompile on ARM
 * Update `CHANGELOG`
+* Merge all to master and checkout master
 * Update version number in `configure.ac`
 * Commit changes
-* Merge all to master and checkout master
 * Test with `sudo make test`
 * Pull latest code for netmap
 * Clone to a clean directory `git clone git@github.com:appneta/tcpreplay.git`
