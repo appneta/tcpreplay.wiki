@@ -20,7 +20,7 @@
   * Upload tarball, CHANGLOG and PGP signature to Google Drive and make public
 * else if this is a full release
   * upload to SourceForge
-  * update [FreeCode](http://freecode.com]
+  * update [FreeCode](http://freecode.com/projects/tcpreplay)
   * `make docs`
   * copy/paste docs/web/*.html contents to man pages in appneta/appneta.github.io project man pages
 * Update [wiki downloads](http://tcpreplay.appneta.com/wiki/installation.html)
