@@ -8,7 +8,7 @@ Welcome to the Tcpreplay Developer wiki! For user wiki visit "http://tcpreplay.a
     * "Legacy wiki":http://tcpreplay.synfin.net/
     * [[Release Checklist]]
 
-Our goal, in combination with the official "tcpedit.appneta.com":http://tcpreplay.appneta.com website, is to provide developers easy way to quickly start contributing to Tcpreplay.
+Our goal, in combination with the official "tcpreplay.appneta.com":http://tcpreplay.appneta.com website, is to provide developers easy way to quickly start contributing to Tcpreplay.
 
 Tcpreplay was created by Aaron Turner and is maintained by Fred Klassen, Co-founder AppNeta and the AppNeta engineering team.
 
