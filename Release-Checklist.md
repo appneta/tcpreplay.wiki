@@ -4,7 +4,7 @@
 * Submit pull request, accept and checkout master
 * Update version number in `configure.ac`
 * `./autogen.sh`
-* `./configure --with-netmap=/home/fklassen/git/netmap-release/ --enable-local-libopts`
+* `./configure --enable-local-libopts`
 * Commit changes
 * Test with `sudo make test`
 * Pull latest code for netmap
