@@ -3,11 +3,11 @@
 * Update `CHANGELOG`
 * Submit pull request, accept and checkout master
 * Update version number in `configure.ac`
+* Pull latest code for netmap
 * `./autogen.sh`
-* `./configure --enable-local-libopts`
+* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
 * Commit changes
 * Test with `sudo make test`
-* Pull latest code for netmap
 * `./autogen.sh`
 * `./configure --enable-local-libopts`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
