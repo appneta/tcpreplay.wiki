@@ -7,6 +7,8 @@
 * `./autogen.sh`
 * `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
 * Commit changes
+* `git checkout master`
+* `git pull origin master`
 * Test with `sudo make test`
 * `./autogen.sh`
 * `./configure --enable-local-libopts`
