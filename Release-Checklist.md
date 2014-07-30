@@ -17,6 +17,7 @@
 * `make clean`
 * `make`
 * `make dist-gzip`
+* Test tarball on a netmap capable machine
 * `gpg -ab -u tcpreplay@appneta.com tcpreplay-4.x.x.tar.gz `
 * `git push origin master`
 * `git push --tags`
