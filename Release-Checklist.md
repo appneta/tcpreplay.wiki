@@ -1,8 +1,8 @@
 * Test performance on minimum Linux and OS X
 * Compile and crosscompile on ARM
 * Update `CHANGELOG`
-* Submit pull request, accept and checkout master
 * Update version number in `configure.ac`
+* Submit pull request, accept and checkout master
 * Pull latest code for netmap
 * `./autogen.sh`
 * `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
