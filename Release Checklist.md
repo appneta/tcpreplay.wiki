@@ -1,0 +1,38 @@
+* Test performance on minimum Linux and OS X
+* Compile and crosscompile on ARM
+* Update `CHANGELOG`
+* Submit pull request, accept and checkout master
+* Update version number in `configure.ac`
+* Pull latest code for netmap
+* `./autogen.sh`
+* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
+* Commit changes
+* `git checkout master`
+* `git pull origin master`
+* Test with `sudo make test`
+* `./autogen.sh`
+* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
+* `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
+* `make version`
+* `make clean`
+* `make`
+* `make dist-gzip`
+* Test tarball on a netmap capable machine
+* `gpg -ab -u tcpreplay@appneta.com tcpreplay-4.x.x.tar.gz `
+* `git push origin master`
+* `git push --tags`
+* If this is a beta release
+  * Create a pre-release in GitHub and provide CHANGELOG comments
+  * Upload tar ball and PGP signature to the GitHub pre-release
+* else if this is a full release
+  * upload to SourceForge
+  * update [FreeCode](http://freecode.com/projects/tcpreplay)
+  * `make docs`
+  * copy/paste docs/web/*.html contents to man pages in appneta/appneta.github.io project man pages
+* Update [wiki downloads](http://tcpreplay.appneta.com/wiki/installation.html)
+* Update [wiki news](http://tcpreplay.appneta.com/wiki/news.html)
+* Update [GitHub release notes](https://github.com/appneta/tcpreplay/releases)
+* Update [Homebrew tcpreplay.rb](https://github.com/Homebrew/homebrew/tree/master/Library/Formula/tcpreplay.rb) and create a pull request
+* Announce to mail list
+* Tweet
+* Close any related GitHub milestones
