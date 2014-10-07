@@ -5,13 +5,13 @@
 * Submit pull request, accept and checkout master
 * Pull latest code for netmap
 * `./autogen.sh`
-* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
+* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts --enable-quick-tx-example`
 * Commit changes
 * `git checkout master`
 * `git pull origin master`
 * Test with `sudo make test`
 * `./autogen.sh`
-* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
+* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts --enable-quick-tx-example`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
