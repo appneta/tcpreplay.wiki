@@ -9,6 +9,7 @@
 * Commit changes
 * `git checkout master`
 * `git pull origin master`
+* `make`
 * Test with `sudo make test`
 * `make maintainer-clean`
 * `./autogen.sh`
