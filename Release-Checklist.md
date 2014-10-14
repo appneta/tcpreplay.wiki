@@ -11,7 +11,7 @@
 * `git pull origin master`
 * `make`
 * Test with `sudo make test`
-* `make maintainer-clean`
+* `sudo make maintainer-clean`
 * `./autogen.sh`
 * `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts --enable-quick-tx-example`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
