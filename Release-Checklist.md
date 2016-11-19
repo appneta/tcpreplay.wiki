@@ -4,6 +4,7 @@
 * Update version number in `configure.ac`
 * Submit pull request, accept and checkout master
 * Pull latest code for netmap
+* `git clean -dfx`
 * `./autogen.sh`
 * `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts --enable-quick-tx-example --enable-quick-tx`
 * Commit changes
