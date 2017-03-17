@@ -20,13 +20,15 @@
 * `make clean`
 * `make`
 * `make dist-gzip`
-* Test tarball on a netmap capable machine
+* `make dist-xz`
+* Test tarballs on a netmap capable machine
 * `gpg -ab -u tcpreplay@appneta.com tcpreplay-4.x.x.tar.gz `
+* `gpg -ab -u tcpreplay@appneta.com tcpreplay-4.x.x.tar.xz `
 * `git push origin master`
 * `git push --tags`
 * If this is a beta release
   * Create a pre-release in GitHub and provide CHANGELOG comments
-  * Upload tar ball and PGP signature to the GitHub pre-release
+  * Upload tar balls and PGP signatures to the GitHub pre-release
 * else if this is a full release
   * upload to SourceForge
   * update [FreeCode](http://freecode.com/projects/tcpreplay)
