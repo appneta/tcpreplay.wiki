@@ -4,9 +4,9 @@
 * Update version number in `configure.ac`
 * Submit pull request, accept and checkout master
 * Pull latest code for netmap
-* `git clean -dfx`
+* `git clean -dfx` (don't forget to back up project files)
 * `./autogen.sh`
-* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts --enable-quick-tx-example --enable-quick-tx`
+* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
 * Commit changes
 * `git checkout master`
 * `git pull origin master`
@@ -14,7 +14,7 @@
 * Test with `sudo make test`
 * `sudo make maintainer-clean`
 * `./autogen.sh`
-* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts --enable-quick-tx-example --enable-quick-tx`
+* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
