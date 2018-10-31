@@ -6,7 +6,7 @@
 * Pull latest code for netmap
 * `git clean -dfx` (don't forget to back up project files)
 * `./autogen.sh`
-* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
+* `./configure --with-testnic=ens33 --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
 * Commit changes
 * `git checkout master`
 * `git pull origin master`
@@ -14,7 +14,7 @@
 * Test with `sudo make test`
 * `sudo make maintainer-clean`
 * `./autogen.sh`
-* `./configure --with-netmap=/home/fklassen/git/netmap --enable-local-libopts`
+* `./configure --enable-local-libopts --with-testnic=ens33 --with-netmap=/home/fklassen/git/netmap`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
@@ -37,7 +37,6 @@
 * Update [wiki downloads](http://tcpreplay.appneta.com/wiki/installation.html)
 * Update [wiki news](http://tcpreplay.appneta.com/wiki/news.html)
 * Update [GitHub release notes](https://github.com/appneta/tcpreplay/releases)
-* Update [Homebrew tcpreplay.rb](https://github.com/Homebrew/homebrew/tree/master/Library/Formula/tcpreplay.rb) and create a pull request
 * Announce to mail list
 * Tweet
 * Close any related GitHub milestones
