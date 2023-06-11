@@ -1,3 +1,4 @@
+* Assume Linux OS and you are on the release branch, e.g. 4.0.0
 * Test performance on minimum Linux and OS X
 * Compile and crosscompile on ARM
 * Update `CHANGELOG`
@@ -8,14 +9,11 @@
 * `mkdir -p build && cd build`
 * `../autogen.sh`
 * `../configure --with-testnic=enp0s5 --with-netmap=/home/fklassen/git/netmap --enable-asan`
-* Commit changes
-* `git checkout master`
-* `git pull origin master`
 * `make`
 * Test with `sudo make test`
 * `sudo make maintainer-clean`
-* `./autogen.sh`
-* `./configure --with-testnic=ens33 --with-netmap=/home/fklassen/git/netmap`
+* `../autogen.sh`
+* `../configure --with-testnic=ens33 --with-netmap=/home/fklassen/git/netmap`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
@@ -25,8 +23,12 @@
 * Test tarballs on a netmap capable machine
 * `gpg -ab -u tcpreplay@appneta.com tcpreplay-4.x.x.tar.gz `
 * `gpg -ab -u tcpreplay@appneta.com tcpreplay-4.x.x.tar.xz `
-* `git push origin master`
+* Commit changes
+* `git push`
 * `git push --tags`
+* Create PR from release branch to master and `Merge pull request`
+* `git checkout master`
+* `git pull origin master`
 * If this is a beta release
   * Create a pre-release in GitHub and provide CHANGELOG comments
   * Upload tar balls and PGP signatures to the GitHub pre-release
