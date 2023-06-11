@@ -5,8 +5,9 @@
 * Submit pull request, accept and checkout master
 * Pull latest code for netmap
 * `git clean -dfx` (don't forget to back up project files)
-* `./autogen.sh`
-* `./configure --with-testnic=enp0s5 --with-netmap=/home/fklassen/git/netmap --enable-asan`
+* `mkdir -p build && cd build`
+* `../autogen.sh`
+* `../configure --with-testnic=enp0s5 --with-netmap=/home/fklassen/git/netmap --enable-asan`
 * Commit changes
 * `git checkout master`
 * `git pull origin master`
