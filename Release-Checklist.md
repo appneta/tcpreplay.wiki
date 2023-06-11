@@ -6,7 +6,7 @@
 * Pull latest code for netmap
 * `git clean -dfx` (don't forget to back up project files)
 * `./autogen.sh`
-* `./configure --with-testnic=ens33 --with-netmap=/home/fklassen/git/netmap --enable-asan`
+* `./configure --with-testnic=enp0s5 --with-netmap=/home/fklassen/git/netmap --enable-asan`
 * Commit changes
 * `git checkout master`
 * `git pull origin master`
