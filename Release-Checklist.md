@@ -13,7 +13,7 @@
 * Test with `sudo make test`
 * `sudo make maintainer-clean`
 * `../autogen.sh`
-* `../configure --with-testnic=ens33 --with-netmap=/home/fklassen/git/netmap`
+* `../configure --with-testnic=enp0s5 --with-netmap=/home/fklassen/git/netmap`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
