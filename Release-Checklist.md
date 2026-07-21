@@ -1,4 +1,4 @@
-* Assume Linux OS and you are on the release branch, e.g. 4.0.0
+* Assume Linux OS and you are on the release branch, e.g. 4.6.0
 * Test performance on minimum Linux and OS X
 * Compile and crosscompile on ARM
 * Update `CHANGELOG`
@@ -34,12 +34,17 @@
   * Upload tar balls and PGP signatures to the GitHub pre-release
 * else if this is a full release
   * upload to SourceForge
-  * update [FreeCode](http://freecode.com/projects/tcpreplay)
-  * `make docs`
-  * copy/paste docs/web/*.html contents to man pages in appneta/appneta.github.io project man pages
-* Update [wiki downloads](http://tcpreplay.appneta.com/wiki/installation.html)
-* Update [wiki news](http://tcpreplay.appneta.com/wiki/news.html)
+  * Refresh the man pages on [appneta/appneta.github.io](https://github.com/appneta/appneta.github.io):
+    * from a clean tcpreplay checkout, regenerate `src/*.adoc`: `python3 scripts/autoopts/generate.py`
+    * for each binary, render the fragment used by `wiki/<binary>-man.markdown`:
+      `asciidoctor -b html5 -s -a sectids -o <binary>.frag.html src/<binary>.adoc`
+    * paste the fragment in below that page's front matter (`layout: manpage`), replacing the old one
+    * note: `docs/Makefile.am`'s `make docs`/`postweb` groff-based `web/*.html` target is what the man
+      pages here used to be copy/pasted from; don't use it for this anymore, it reproduces the old
+      double-nested-HTML look the site moved away from
+* Verify [wiki downloads](http://tcpreplay.appneta.com/wiki/installation.html) still points at
+  [`releases/latest`](https://github.com/appneta/tcpreplay/releases/latest) (it's a static link now,
+  shouldn't normally need editing per release)
 * Update [GitHub release notes](https://github.com/appneta/tcpreplay/releases)
 * Announce to mail list
-* Tweet
 * Close any related GitHub milestones
