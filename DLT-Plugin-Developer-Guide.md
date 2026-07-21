@@ -118,6 +118,9 @@ The cleanest real examples to read alongside this guide: `dlt_null` (simplest â€
 decode/encode) and `dlt_en10mb` (most complete â€” VLAN handling, MAC rewriting, the
 `enet_*` config API). Both live under `src/tcpedit/plugins/`.
 
+See also: [[Tcpedit Plugin Architecture]] (the design rationale behind this plugin
+system) and [[Using libtcpedit]] (using the library as a caller, rather than extending it).
+
 ---
 *Adapted from the original 2009 "Tcpedit Developer How To" by Aaron Turner, recovered via
 the [Wayback Machine](http://web.archive.org/web/20180826235054/http://tcpreplay.synfin.net:80/wiki/tcpeditDeveloper)

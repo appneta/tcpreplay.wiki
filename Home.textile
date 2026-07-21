@@ -3,7 +3,11 @@ Welcome to the Tcpreplay Developer wiki! For user wiki visit "http://tcpreplay.a
     * "Bug Reporting":http://github.com/appneta/tcpreplay/issues
     * [[Developer Community]]
     * [[Download and Install]]
+    * [[Usage Examples]]
+    * [[Common Arguments]]
     * [[DLT Plugin Developer Guide]]
+    * [[Using libtcpedit]]
+    * [[Tcpedit Plugin Architecture]]
     * "Tcpreplay User wiki":http://tcpreplay.appneta.com
     * [[Release Checklist]]
 
