@@ -4,7 +4,9 @@
 `tcpbridge`, and `tcpreplay-edit` — see `CLAUDE.md`'s architecture notes. This page is for
 embedding it in your own program, rather than using it through those CLI tools. Verified
 against `4.6.0-beta1`'s public API (`src/tcpedit/tcpedit.h`, `tcpedit_api.h`,
-`tcpedit_types.h`).
+`tcpedit_types.h`, `parse_args.h`) — note `tcpedit_post_args()` specifically is declared
+in `parse_args.h`, pulled in transitively by `#include "tcpedit/tcpedit.h"`, not in
+`tcpedit.h` itself.
 
 There are two ways to configure a `tcpedit_t` context:
 
