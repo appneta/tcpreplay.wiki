@@ -8,6 +8,8 @@ against `4.6.0-beta1`'s public API (`src/tcpedit/tcpedit.h`, `tcpedit_api.h`,
 in `parse_args.h`, pulled in transitively by `#include "tcpedit/tcpedit.h"`, not in
 `tcpedit.h` itself.
 
+Companion to [[Using libtcpreplay]] — that library sends packets, this one rewrites them.
+
 There are two ways to configure a `tcpedit_t` context:
 
 1. Let AutoOpts parse CLI options for you and hand them to libtcpedit (`tcpedit_post_args()`).
