@@ -2,18 +2,19 @@
 * Test performance on minimum Linux and OS X
 * Compile and crosscompile on ARM
 * Update `CHANGELOG`
+  * remove and squash any `beta-x` sections
+  * first row should contain current date and current release version
 * Update version number in `configure.ac`
 * Submit pull request, accept and checkout master
-* Pull latest code for netmap
 * `git clean -dfx` (don't forget to back up project files)
 * `mkdir -p build && cd build`
 * `../autogen.sh`
-* `../configure --with-testnic=enp0s5 --with-netmap=/home/fklassen/git/netmap --enable-asan`
+* `../configure --with-testnic=enp0s5 --enable-asan`
 * `make`
 * Test with `sudo make test`
 * `sudo make maintainer-clean`
 * `../autogen.sh`
-* `../configure --with-testnic=enp0s5 --with-netmap=/home/fklassen/git/netmap`
+* `../configure --with-testnic=enp0s5`
 * `git tag -u tcpreplay@appneta.com v4.x.x -m "4.x.x"`
 * `make version`
 * `make clean`
