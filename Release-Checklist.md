@@ -12,6 +12,7 @@
 * `../configure --with-testnic=enp0s5 --enable-asan`
 * `make`
 * Test with `sudo make test`
+* Test with `make check`
 * `sudo make maintainer-clean`
 * `../autogen.sh`
 * `../configure --with-testnic=enp0s5`
